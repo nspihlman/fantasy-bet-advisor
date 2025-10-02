@@ -1,0 +1,5 @@
+ESPN_S2 = ""
+SWID = ""
+TEAM_ID = -1
+LEAGUE_ID = -1
+YEAR = -1
