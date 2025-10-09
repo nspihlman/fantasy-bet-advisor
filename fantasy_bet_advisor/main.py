@@ -1,5 +1,5 @@
 from fantasy_bet_advisor.betting import players_to_avoid_betting, team_to_avoid_betting
-from cookie_values import TEAM_NAME
+from config import TEAM_NAME
 from fantasy_bet_advisor.output import print_teams_to_avoid, print_players_to_avoid
 
 

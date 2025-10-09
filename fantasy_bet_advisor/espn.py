@@ -1,5 +1,5 @@
 from espn_api.football import League, Team, Player
-from cookie_values import ESPN_S2, SWID, LEAGUE_ID, YEAR
+from config import ESPN_S2, SWID, LEAGUE_ID, YEAR
 
 def get_league() -> League:
     """Method to return a league object given certain cookie and league values"""

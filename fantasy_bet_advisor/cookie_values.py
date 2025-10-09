@@ -1,5 +1,0 @@
-ESPN_S2 = ""
-SWID = ""
-TEAM_NAME = ""
-LEAGUE_ID = -1
-YEAR = -1
