@@ -9,7 +9,6 @@ def print_players_to_avoid(players: list[str]) -> None:
 
     for player in players:
         print(f"  - {player}")
-    print("\n")
 
 def print_teams_to_avoid(teams: list[str]) -> None:
     header = "Take caution when betting on these teams!"
@@ -20,4 +19,3 @@ def print_teams_to_avoid(teams: list[str]) -> None:
 
     for team in teams:
         print(f"  - {team}")
-    print("\n")
